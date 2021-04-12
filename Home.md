@@ -1,0 +1,27 @@
+# Project Name
+
+Trentoniana Catalog System
+
+# Project Description
+
+Group 1 will be making a database system to hold information related to the Trentoniana interview recordings and transcripts.
+
+As more of the project is made, more sections will be filled out.
+
+# Proposal
+
+See our most up to date proposal and specification document linked [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Proposal_stage3.pdf)
+
+Past stage documents are in the `docs` folder with an appropriate name.
+
+# Database Design Documents
+
+See our original database design document [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Database%20Model%20-%20Stage%20III.pdf)
+
+You can see our UPDATED database model [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Database%20Model%20Updated%20-%20Stage%20IV.pdf)
+
+# Design Document(s)
+
+Our design document is seen [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Stage%20Va%20-%20Updated%20Design%20Doc.pdf).
+
+# Other Documents
