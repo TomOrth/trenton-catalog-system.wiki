@@ -25,3 +25,5 @@ You can see our UPDATED database model [here](https://github.com/TCNJ-degoodj/st
 Our design document is seen [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Stage%20Va%20-%20Updated%20Design%20Doc.pdf).
 
 # Other Documents
+
+Final Presentation is [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Stage%20VI%20Final%20Presentation%20-%20Group%201.pdf)
