@@ -31,4 +31,4 @@ Our design document is seen [here](https://github.com/TomOrth/trenton-catalog-sy
 
 Final Presentation is [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Stage%20VI%20Final%20Presentation%20-%20Group%201.pdf)
 
-Final Report is [here]()
+Final Report is [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Stage%20VII%20-%20Final%20Report.pdf)
