@@ -25,6 +25,7 @@ You can see our UPDATED database model [here](https://github.com/TomOrth/trenton
 # Design Document(s)
 
 Our original design document is seen [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Stage%20IV.pdf).
+
 Our design document is seen [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Stage%20Va%20-%20Updated%20Design%20Doc.pdf).
 
 # Other Documents
