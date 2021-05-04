@@ -10,11 +10,11 @@ As more of the project is made, more sections will be filled out.
 
 # Proposal
 
-See our most up to date proposal and specification document linked [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Proposal_stage3.pdf)
+See our most up to date proposal and specification document linked [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Proposal_stage3.pdf)
 
-Original Proposal is [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/proposal_stageII_a.pdf)
+Original Proposal is [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/proposal_stageII_a.pdf)
 
-Second Iteration is [here](https://github.com/TCNJ-degoodj/stage-v-group-1/blob/main/docs/Proposal_stageII_b.pdf)
+Second Iteration is [here](https://github.com/TomOrth/trenton-catalog-system/blob/main/docs/Proposal_stageII_b.pdf)
 
 # Database Design Documents
 
