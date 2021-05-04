@@ -4,9 +4,7 @@ Trentoniana Catalog System
 
 # Project Description
 
-Group 1 will be making a database system to hold information related to the Trentoniana interview recordings and transcripts.
-
-As more of the project is made, more sections will be filled out.
+Group 1 created a database and application system to house transcripts from the Trentoniana collection. This includes the mp3 files, PDF of the transcript. We have search capabilities for authenticated users for participants, locations, keywords, and the actual transcript entries themselves. We also provide functionality for librarians to update, delete, and upload new data points mentioned above. 
 
 # Proposal
 
